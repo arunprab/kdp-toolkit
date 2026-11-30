@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kdp-toolkit"
+version = "0.1.0"
+description = "KDP print-PDF preflight and Kindle EPUB QA"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Arunkumar" }]
+dependencies = ["pypdf>=4.0", "Pillow>=9.0"]
+
+[project.scripts]
+kdp-toolkit = "kdp_toolkit.__main__:main"
+
+[tool.setuptools]
+packages = ["kdp_toolkit"]

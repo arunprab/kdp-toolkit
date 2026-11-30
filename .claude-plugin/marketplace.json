@@ -1,0 +1,13 @@
+{
+  "name": "kdp-toolkit-local",
+  "description": "Local marketplace for the kdp-toolkit plugin",
+  "owner": { "name": "Arunkumar" },
+  "plugins": [
+    {
+      "name": "kdp-toolkit",
+      "source": "./",
+      "description": "KDP print-PDF preflight and Kindle EPUB QA",
+      "author": { "name": "Arunkumar" }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "kdp-toolkit",
+  "version": "0.1.0",
+  "description": "KDP print-PDF preflight (trim, bleed, margins/gutter, fonts, images, page count) and Kindle EPUB QA for fixed-layout books, with Claude-written alt text.",
+  "author": { "name": "Arunkumar" },
+  "keywords": ["kdp", "kindle", "epub", "pdf", "preflight", "publishing", "fixed-layout", "accessibility"],
+  "license": "MIT"
+}
